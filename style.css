@@ -27,7 +27,7 @@ p{
 }
 
 li{
-    color:aqua;
+    color:#ffffff;
 }
 
 a{
@@ -56,6 +56,16 @@ a{
     border-radius: 50%;
     float: left;
     margin-right: 12px;
+}
+.box {
+    width: 220px;
+    height: 251px;
+    margin: 12px;
+    border: 2px solid #444;
+    border-radius: 8px;
+    background-color: #923b41;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.80);
+    box-sizing: border-box;
 }
 
 .centred-content {
