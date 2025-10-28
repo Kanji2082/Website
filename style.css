@@ -4,7 +4,7 @@ body{
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: cover;
-    font-family:Cambria, Cochin, Georgia, Times, 
+    font-family:Cambria, Cochin, Georgia, Times; 
 }
 
 h1{
@@ -59,7 +59,7 @@ a{
 }
 .box {
     width: 220px;
-    height: 251px;
+    height: 266px;
     margin: 12px;
     border: 2px solid #444;
     border-radius: 8px;
