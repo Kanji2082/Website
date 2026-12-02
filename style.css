@@ -16,7 +16,7 @@ h1{
 }
 
 h2{
-    color:#fad87b;
+    color:#8F0000;
     text-align:center;
     font-weight:bold;
     font-style:italic;
@@ -27,11 +27,11 @@ p{
 }
 
 li{
-    color:#ffffff;
+    color:#000000;
 }
 
 a{
-    color:#ffbb00
+    color:#00FBFF
 }
 
 .Banner {
@@ -45,7 +45,7 @@ a{
     margin: 12px;
     border: 2px solid #444;
     border-radius: 8px;
-    background-color: #923b41;
+    background-color: #ffffff;
     box-shadow: 0 4px 8px rgba(0,0,0,0.80);
     box-sizing: border-box;
 }
@@ -63,7 +63,7 @@ a{
     margin: 12px;
     border: 2px solid #444;
     border-radius: 8px;
-    background-color: #923b41;
+    background-color: #ffffff;
     box-shadow: 0 4px 8px rgba(0,0,0,0.80);
     box-sizing: border-box;
 }
@@ -83,7 +83,7 @@ a{
 }
 /* stuff that doesnt change */
 .navbutton {
-    background-color: #6e1627;
+    background-color: rebeccapurple;
     border: 2px dashed #444;
     
     display: inline-block;
