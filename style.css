@@ -1,6 +1,6 @@
 body{
     color:#ffffff;
-    background-image:url(images/background.png);
+    background-image:url(images/kokuhaori.jpg);
     background-repeat: no-repeat;
     background-attachment: fixed;
     background-size: cover;
@@ -71,7 +71,7 @@ a{
 .centred-content {
     max-width: 800px;
     height: 100%;
-    background-image: url(images/kokuhaori.jpg);
+    background-color: #000000;
     margin-left: auto;
     margin-right: auto;
     padding: 50px
