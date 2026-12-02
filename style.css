@@ -1,5 +1,5 @@
 body{
-    color:#ffffff;
+    color:#000000;
     background-image:url(images/kokuhaori.jpg);
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -8,7 +8,7 @@ body{
 }
 
 h1{
-    color:#dac3ff;
+    color:#000000;
     text-align:center;
     text-decoration:underline;
     font-weight:bold;
@@ -23,7 +23,7 @@ h2{
 }
 
 p{
-    color:#ffffff;
+    color:#000000;
 }
 
 li{
@@ -35,7 +35,7 @@ a{
 }
 
 .Banner {
-    background-color:black;
+    background-color:#dac3ff;
     border-radius:25px;
 }
 
@@ -71,7 +71,7 @@ a{
 .centred-content {
     max-width: 800px;
     height: 100%;
-    background-color: #000000;
+    background-color: #dac3ff;
     margin-left: auto;
     margin-right: auto;
     padding: 50px
